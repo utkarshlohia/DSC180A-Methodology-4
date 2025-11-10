@@ -2,14 +2,15 @@
 
 
 **What is the most interesting topic covered in your domain this quarter?**  
-The most interesting topic covered was *latent class analysis (LCA)*, which allowed us to identify hidden subgroups of patients in critical care based on multimorbidity profiles. It was fascinating to see how machine learning could uncover clinically meaningful patient classes that correlate with outcomes like sepsis and mortality, offering insight beyond traditional single-disease approaches.
+The most interesting topic this quarter was *latent class analysis (LCA)* and how it can uncover hidden subgroups in clinical datasets. I found it especially engaging to see how machine learning can reveal underlying health patterns—like multimorbidity clusters—that traditional medical classifications often miss.
 
 **Describe a potential investigation you would like to pursue for your Quarter 2 Project.**  
-For my Quarter 2 Project, I would like to investigate *how multimorbidity subgroups evolve over time during ICU stays*, specifically analyzing transitions between health states and their relationship to sepsis onset and mortality. This would extend the original paper’s static analysis into a temporal framework using longitudinal data from MIMIC-IV.
+For my Quarter 2 Project, I would like to build a *predictive model that estimates a patient’s likelihood of developing sepsis based on their multimorbidity profile and ICU data*. The idea is to extend the LCA approach by using classification or deep learning techniques (e.g., logistic regression, random forests, or neural networks) to predict sepsis risk in new patients using features derived from MIMIC-IV or similar datasets.
 
 **What is a potential change you’d make to the approach taken in your current Quarter 1 Project?**  
-A potential change I would make is incorporating *temporal features*—such as vital sign trends or lab result trajectories—instead of relying solely on static comorbidity indicators. This could improve the model’s ability to predict dynamic outcomes like sepsis progression and recovery patterns.
+In Quarter 1, the focus was mainly on identifying subgroups using unsupervised methods. In Quarter 2, I would shift toward *supervised prediction*—training a model to forecast outcomes like sepsis or mortality using those subgroup features. I would also incorporate *temporal features* such as lab trends or vitals over time, which the first project didn’t explore.
 
 **What other techniques would you be interested in using in your project?**  
-I would be interested in applying *Hidden Markov Models (HMMs)* or *sequence-based clustering methods* to capture temporal transitions between patient states. Additionally, I’d like to explore *graph-based methods* for visualizing multimorbidity networks and *Bayesian inference* to quantify uncertainty in subgroup assignments.
+I’d like to explore *logistic regression, random forests, and neural networks* for supervised prediction, and possibly *SHAP or LIME* for model interpretability. Additionally, I might experiment with *survival analysis* or *time-to-event modeling* to predict not just whether sepsis occurs, but *when* it is likely to develop during a patient’s ICU stay.
+
 
